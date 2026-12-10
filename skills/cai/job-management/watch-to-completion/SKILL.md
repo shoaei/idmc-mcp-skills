@@ -5,7 +5,7 @@ description: Poll a known Informatica CAI process instance for completion. Repor
 
 # Watch a CAI process to completion
 
-Use this read-only workflow on the CAI Job Management MCP. Monitor one exact process instance in the active IDMC account.
+Use this read-only workflow on the CAI Job Management MCP. Monitor one process instance by its exact `processId` in the active IDMC account.
 
 ## Check the inputs
 
